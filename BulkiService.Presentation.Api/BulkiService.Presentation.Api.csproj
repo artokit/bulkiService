@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+        <RootNamespace>Presentation.Api</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Content Include="..\.dockerignore">
+        <Link>.dockerignore</Link>
+      </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Mapster" Version="10.0.6" />
+      <PackageReference Include="MediatR" Version="14.1.0" />
+      <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.5" />
+      <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.5">
+        <PrivateAssets>all</PrivateAssets>
+        <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      </PackageReference>
+      <PackageReference Include="Swashbuckle.AspNetCore" Version="7.3.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Application\BulkiService.Application.Auth\BulkiService.Application.Auth.csproj" />
+      <ProjectReference Include="..\BulkiService.Domain.Users\BulkiService.Domain.Users.csproj" />
+      <ProjectReference Include="..\BulkiService.Infrastructure.Auth\BulkiService.Infrastructure.Auth.csproj" />
+      <ProjectReference Include="..\BulkiService.Infrastructure.DataAccess\BulkiService.Infrastructure.DataAccess.csproj" />
+      <ProjectReference Include="..\BulkiService.Infrastructure.Users\BulkiService.Infrastructure.Users.csproj" />
+      <ProjectReference Include="..\BulkiService.Presentation.Contracts\BulkiService.Presentation.Contracts.csproj" />
+    </ItemGroup>
+
+</Project>
