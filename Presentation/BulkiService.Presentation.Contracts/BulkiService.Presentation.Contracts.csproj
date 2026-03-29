@@ -8,7 +8,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\Application\BulkiService.Application.Auth\BulkiService.Application.Auth.csproj" />
+      <ProjectReference Include="..\..\Application\BulkiService.Application.Auth\BulkiService.Application.Auth.csproj" />
     </ItemGroup>
 
     <ItemGroup>

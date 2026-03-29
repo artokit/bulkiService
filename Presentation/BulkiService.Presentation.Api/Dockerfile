@@ -1,5 +1,5 @@
 # Сборка из корня репозитория:
-#   docker build -f BulkiService.Presentation.Api/Dockerfile .
+#   docker build -f Presentation/BulkiService.Presentation.Api/Dockerfile .
 
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS base
 WORKDIR /app
@@ -9,7 +9,7 @@ FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
 COPY . .
-RUN dotnet publish "BulkiService.Presentation.Api/BulkiService.Presentation.Api.csproj" \
+RUN dotnet publish "Presentation/BulkiService.Presentation.Api/BulkiService.Presentation.Api.csproj" \
     -c "$BUILD_CONFIGURATION" \
     -o /app/publish \
     /p:UseAppHost=false

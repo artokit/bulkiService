@@ -9,7 +9,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <Content Include="..\.dockerignore">
+      <Content Include="..\..\.dockerignore">
         <Link>.dockerignore</Link>
       </Content>
     </ItemGroup>
@@ -26,11 +26,11 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\Application\BulkiService.Application.Auth\BulkiService.Application.Auth.csproj" />
-      <ProjectReference Include="..\BulkiService.Domain.Users\BulkiService.Domain.Users.csproj" />
-      <ProjectReference Include="..\BulkiService.Infrastructure.Auth\BulkiService.Infrastructure.Auth.csproj" />
-      <ProjectReference Include="..\BulkiService.Infrastructure.DataAccess\BulkiService.Infrastructure.DataAccess.csproj" />
-      <ProjectReference Include="..\BulkiService.Infrastructure.Users\BulkiService.Infrastructure.Users.csproj" />
+      <ProjectReference Include="..\..\Application\BulkiService.Application.Auth\BulkiService.Application.Auth.csproj" />
+      <ProjectReference Include="..\..\Domain\BulkiService.Domain.Users\BulkiService.Domain.Users.csproj" />
+      <ProjectReference Include="..\..\Infrastructure\BulkiService.Infrastructure.Auth\BulkiService.Infrastructure.Auth.csproj" />
+      <ProjectReference Include="..\..\Infrastructure\BulkiService.Infrastructure.DataAccess\BulkiService.Infrastructure.DataAccess.csproj" />
+      <ProjectReference Include="..\..\Infrastructure\BulkiService.Infrastructure.Users\BulkiService.Infrastructure.Users.csproj" />
       <ProjectReference Include="..\BulkiService.Presentation.Contracts\BulkiService.Presentation.Contracts.csproj" />
     </ItemGroup>
 
